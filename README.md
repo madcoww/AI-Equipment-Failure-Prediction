@@ -4,9 +4,9 @@
 
 ## 일정 진행률
 
-**60.0% · 전체 55일 중 33일 진행** — 2026년 11월 13일 기준
+**61.8% · 전체 55일 중 34일 진행** — 2026년 11월 16일 기준
 
-`████████████░░░░░░░░` 60.0%
+`████████████░░░░░░░░` 61.8%
 
 강사님 시간표의 수업·프로젝트 일자 기준이며, 개인 복습 완료율은 아닙니다. 견학·비직무 일정과 자습은 진행 일수에서 제외합니다.
 
@@ -32,12 +32,15 @@
 - 시계열 데이터 분석: 시간 인덱스·집계, 추세·변동성, 리샘플링과 결측·누락 시점 전처리 (NASA C-MAPSS 데이터)
 - TensorFlow 딥러닝 기초 (타이타닉 실습)
 - 철강 공정과 설비 신호, 센서 고장 판별, P-F 간격, 예지보전 대상 선정과 라벨 설계
+- 머신러닝 기초와 Z-score 이상탐지, API·JSON 실습
 
 ## 실습 파일 사용 방법
 
 VS Code 또는 Jupyter에서 `practice/`의 실습 파일을 열어 실행합니다. Notebook(`.ipynb`)은 맨 위 코드 칸부터 차례로 실행합니다.
 
 실습에 필요한 라이브러리를 설치하고, 데이터 경로는 자신의 파일 위치에 맞게 수정해 주세요.
+
+11월 16일 실습은 [머신러닝·Z-score](practice/day34/day34_note.ipynb)와 [API·JSON](practice/day34/api_note.ipynb)에 있습니다. 머신러닝 실습은 [MIMII](data/25_mimii_features.csv)와 [C-MAPSS](data/25_cmapss_sample.csv)를 사용합니다. NASA APOD 실습은 `NASA_API_KEY` 환경 변수나 실행 중 입력으로 키를 받습니다.
 
 웹 실습은 [web/first_web.html](web/first_web.html)을 브라우저에서 엽니다. CSS와 JavaScript가 상대 경로로 연결되어 있으므로 `web/` 폴더 구조를 함께 유지합니다.
 
@@ -73,7 +76,7 @@ VS Code 또는 Jupyter에서 `practice/`의 실습 파일을 열어 실행합니
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | [2 📘](https://www.notion.so/40c49b7c93d781d29996e4f6dcace923) | [3 📘](https://www.notion.so/40e49b7c93d7812eb721f038f80c5b01) | [4 📘](https://www.notion.so/40e49b7c93d78178bd68dd366fedea62) | [5 📘](https://www.notion.so/41249b7c93d781e9abe6fc75caf29924) | [6 📘](https://www.notion.so/41249b7c93d781c58cd6ff17705106c6) | 7 |
 | 8 | [9 📘](https://www.notion.so/41749b7c93d781cbb225d145b1cc322c) | [10 📘](https://www.notion.so/41749b7c93d7816c8147cbcfbbee45a6) | [11 📘](https://www.notion.so/41749b7c93d78116a8d7f2adf7b6fdf3) | [12 📘](https://www.notion.so/41749b7c93d781d4b936c149613f7fb5) | [13 📘](https://www.notion.so/41749b7c93d781e4beaadfb930e65908) | 14 |
-| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
+| 15 | [16 📘](https://www.notion.so/41a49b7c93d7813a9e40f27edd5f5ba0) | 17 | 18 | 19 | 20 | 21 |
 | 22 | 23 | 24 | 25 | 26 | 27 | 28 |
 | 29 | 30 |  |  |  |  |  |
 
