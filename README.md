@@ -4,11 +4,11 @@
 
 ## 일정 진행률
 
-**61.8% · 전체 55일 중 34일 진행** — 2026년 11월 16일 기준
+**86.8% · 전체 114일 중 99일 경과** — 2026년 12월 21일 기준
 
-`████████████░░░░░░░░` 61.8%
+`█████████████████░░░` 86.8%
 
-강사님 시간표의 수업·프로젝트 일자 기준이며, 개인 복습 완료율은 아닙니다. 견학·비직무 일정과 자습은 진행 일수에서 제외합니다.
+과정 기간 2026년 9월 14일 ~ 2027년 1월 5일의 달력 날짜 기준이며, 개인 복습 완료율은 아닙니다. 수업·프로젝트 일정(55일차)은 12월 15일에 마쳤습니다.
 
 ## 폴더 구성
 
@@ -46,9 +46,9 @@ VS Code 또는 Jupyter에서 `practice/`의 실습 파일을 열어 실행합니
 
 ## 노션 정리본 달력
 
-**📘 수업 정리 · 📊 통계 정리 · 📚 자습 · 🏭 견학 · 🎤 특강·비직무 교육**
+**📘 수업 정리 · 📊 통계 정리 · 📚 자습 · 🛠 프로젝트 · 🏭 견학 · 🎤 특강·비직무 교육**
 
-날짜 또는 아이콘을 누르면 해당 노션 정리본이 열립니다.
+날짜 또는 아이콘을 누르면 해당 노션 정리본이 열립니다. 프로젝트 기간(11월 25일~12월 15일)은 [팀 GitHub](https://github.com/posco-knda-da3-wafers)으로 연결됩니다.
 
 ### 2026년 9월
 
@@ -76,9 +76,22 @@ VS Code 또는 Jupyter에서 `practice/`의 실습 파일을 열어 실행합니
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | [2 📘](https://www.notion.so/40c49b7c93d781d29996e4f6dcace923) | [3 📘](https://www.notion.so/40e49b7c93d7812eb721f038f80c5b01) | [4 📘](https://www.notion.so/40e49b7c93d78178bd68dd366fedea62) | [5 📘](https://www.notion.so/41249b7c93d781e9abe6fc75caf29924) | [6 📘](https://www.notion.so/41249b7c93d781c58cd6ff17705106c6) | 7 |
 | 8 | [9 📘](https://www.notion.so/41749b7c93d781cbb225d145b1cc322c) | [10 📘](https://www.notion.so/41749b7c93d7816c8147cbcfbbee45a6) | [11 📘](https://www.notion.so/41749b7c93d78116a8d7f2adf7b6fdf3) | [12 📘](https://www.notion.so/41749b7c93d781d4b936c149613f7fb5) | [13 📘](https://www.notion.so/41749b7c93d781e4beaadfb930e65908) | 14 |
-| 15 | [16 📘](https://www.notion.so/41a49b7c93d7813a9e40f27edd5f5ba0) | 17 | 18 | 19 | 20 | 21 |
-| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
-| 29 | 30 |  |  |  |  |  |
+| 15 | [16 📘](https://www.notion.so/41a49b7c93d7813a9e40f27edd5f5ba0) | [17 📘](https://www.notion.so/41b49b7c93d781139a0ff0670e5c6fa4) | [18 📘](https://www.notion.so/41c49b7c93d781f0b2d2ccc71a33a930) | [19 📘](https://www.notion.so/42249b7c93d781e2bfecf9f87fa8c742) | [20 📘](https://www.notion.so/42249b7c93d7813d8320e1876c20502f) | 21 |
+| 22 | [23 📘](https://www.notion.so/42249b7c93d78183a245ee4eb0f003f6) | [24 📘](https://www.notion.so/43d49b7c93d781a897bad49bd42789fb) | [25 🛠](https://github.com/posco-knda-da3-wafers) | [26 🛠](https://github.com/posco-knda-da3-wafers) | [27 🛠](https://github.com/posco-knda-da3-wafers) | 28 |
+| 29 | [30 🛠](https://github.com/posco-knda-da3-wafers) |  |  |  |  |  |
+
+### 2026년 12월
+
+| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|  |  | [1 🛠](https://github.com/posco-knda-da3-wafers) | [2 🛠](https://github.com/posco-knda-da3-wafers) | [3 🛠](https://github.com/posco-knda-da3-wafers) | [4 🛠](https://github.com/posco-knda-da3-wafers) | 5 |
+| 6 | [7 🛠](https://github.com/posco-knda-da3-wafers) | [8 🛠](https://github.com/posco-knda-da3-wafers) | [9 🛠](https://github.com/posco-knda-da3-wafers) | [10 🛠](https://github.com/posco-knda-da3-wafers) | [11 🛠](https://github.com/posco-knda-da3-wafers) | 12 |
+| 13 | [14 🛠](https://github.com/posco-knda-da3-wafers) | [15 🛠](https://github.com/posco-knda-da3-wafers) | 16 🎤 | 17 🎤 | 18 🏭 | 19 |
+| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
+| 27 | 28 | 29 | 30 | 31 |  |  |
+
+- 12월 16~17일 🎤 선후배 커뮤니케이션, 레고 실습 (위드오 대표 오ㅇㅇ 강사님)
+- 12월 18일 🏭 포항제철소 견학
 
 ## PDF·강의자료 저작권 안내
 

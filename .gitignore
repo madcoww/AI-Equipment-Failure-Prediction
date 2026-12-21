@@ -37,3 +37,21 @@ data/15_사출성형_로그 - 복사본.csv
 
 # GitHub 100MB 제한 초과 데이터
 /data/pj_practice/st12000nm0008_2024Q2-2026Q2.parquet
+
+# Claude 설정
+/.claude/
+
+# 100MB 초과·재생성 가능한 모델 파일
+/cv/yolov3.weights
+/practice/day42/data/model/all/
+/practice/day44/data/model/MNIST_*.keras
+/practice/day47/data/model/MNIST_*.hdf5
+
+# 같은 파일 사본 (lectures/week10에 원본 보관)
+/practice/day40/수학_데이터_기초자료_모델설계_26_11.xlsx
+/practice/day41/수학_데이터_기초자료_모델설계_26_11.xlsx
+/practice/day46/수학_데이터_기초자료_모델설계_26_11.xlsx
+
+# 압축을 푼 폴더와 내용이 같은 zip
+/lectures/week9/5일차_실습_20_261109_20/배포_*.zip
+/practice/day45/QA(TDD)/06_Docker_ERD_실습_with_tests.zip

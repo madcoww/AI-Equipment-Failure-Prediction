@@ -5,7 +5,7 @@ from pathlib import Path
 import pandas as pd
 
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(r"c:\AI Equipment Failure Prediction\lectures\week9\3일차실습_20_261109_11")
 pressure_raw = pd.read_csv(BASE / "03-02_압력_고속원본.csv", parse_dates=["timestamp"])
 pressure_saved = pd.read_csv(BASE / "03-02_압력_1분평균_가공본.csv", parse_dates=["timestamp"])
 temp_raw = pd.read_csv(BASE / "03-02_온도_10초원본.csv", parse_dates=["timestamp"])
