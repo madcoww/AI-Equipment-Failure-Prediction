@@ -87,11 +87,12 @@ VS Code 또는 Jupyter에서 `practice/`의 실습 파일을 열어 실행합니
 |  |  | [1 🛠](https://github.com/posco-knda-da3-wafers) | [2 🛠](https://github.com/posco-knda-da3-wafers) | [3 🛠](https://github.com/posco-knda-da3-wafers) | [4 🛠](https://github.com/posco-knda-da3-wafers) | 5 |
 | 6 | [7 🛠](https://github.com/posco-knda-da3-wafers) | [8 🛠](https://github.com/posco-knda-da3-wafers) | [9 🛠](https://github.com/posco-knda-da3-wafers) | [10 🛠](https://github.com/posco-knda-da3-wafers) | [11 🛠](https://github.com/posco-knda-da3-wafers) | 12 |
 | 13 | [14 🛠](https://github.com/posco-knda-da3-wafers) | [15 🛠](https://github.com/posco-knda-da3-wafers) | [16 🎤](https://www.notion.so/43d49b7c93d781ceb6cadf76a33d254a) | [17 🎤](https://www.notion.so/43d49b7c93d781ceb6cadf76a33d254a) | [18 🏭](https://www.notion.so/43d49b7c93d781ab8cb9d6e5bf3a8c27) | 19 |
-| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
+| 20 | [21 🎤](https://www.notion.so/43f49b7c93d781c3a35acd92c6f22840) | 22 | 23 | 24 | 25 | 26 |
 | 27 | 28 | 29 | 30 | 31 |  |  |
 
 - 12월 16~17일 🎤 선후배 커뮤니케이션, 레고 실습 (위드오 대표 오ㅇㅇ 강사님)
 - 12월 18일 🏭 포항제철소 견학
+- 12월 21일 🎤 취업 특강: 자기소개서와 면접 전략
 
 ## PDF·강의자료 저작권 안내
 
