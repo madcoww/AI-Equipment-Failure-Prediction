@@ -4,9 +4,9 @@
 
 ## 일정 진행률
 
-**86.8% · 전체 114일 중 99일 경과** — 2026년 12월 21일 기준
+**88.6% · 전체 114일 중 101일 경과** — 2026년 12월 23일 기준
 
-`█████████████████░░░` 86.8%
+`█████████████████░░░` 88.6%
 
 과정 기간 2026년 9월 14일 ~ 2027년 1월 5일의 달력 날짜 기준이며, 개인 복습 완료율은 아닙니다. 수업·프로젝트 일정(55일차)은 12월 15일에 마쳤습니다.
 
@@ -87,12 +87,14 @@ VS Code 또는 Jupyter에서 `practice/`의 실습 파일을 열어 실행합니
 |  |  | [1 🛠](https://github.com/posco-knda-da3-wafers) | [2 🛠](https://github.com/posco-knda-da3-wafers) | [3 🛠](https://github.com/posco-knda-da3-wafers) | [4 🛠](https://github.com/posco-knda-da3-wafers) | 5 |
 | 6 | [7 🛠](https://github.com/posco-knda-da3-wafers) | [8 🛠](https://github.com/posco-knda-da3-wafers) | [9 🛠](https://github.com/posco-knda-da3-wafers) | [10 🛠](https://github.com/posco-knda-da3-wafers) | [11 🛠](https://github.com/posco-knda-da3-wafers) | 12 |
 | 13 | [14 🛠](https://github.com/posco-knda-da3-wafers) | [15 🛠](https://github.com/posco-knda-da3-wafers) | [16 🎤](https://www.notion.so/43d49b7c93d781ceb6cadf76a33d254a) | [17 🎤](https://www.notion.so/43d49b7c93d781ceb6cadf76a33d254a) | [18 🏭](https://www.notion.so/43d49b7c93d781ab8cb9d6e5bf3a8c27) | 19 |
-| 20 | [21 🎤](https://www.notion.so/43f49b7c93d781c3a35acd92c6f22840) | 22 | 23 | 24 | 25 | 26 |
+| 20 | [21 🎤](https://www.notion.so/43f49b7c93d781c3a35acd92c6f22840) | [22 🎤](https://www.notion.so/43f49b7c93d7819d9099c8502f2ea8ec) | [23 🎤](https://www.notion.so/43f49b7c93d7812ca77fe45780d6de2e) | 24 | 25 | 26 |
 | 27 | 28 | 29 | 30 | 31 |  |  |
 
 - 12월 16~17일 🎤 선후배 커뮤니케이션, 레고 실습 (위드오 대표 오ㅇㅇ 강사님)
 - 12월 18일 🏭 포항제철소 견학
 - 12월 21일 🎤 셀프브랜딩(이력서) 특강: 자기소개서와 면접 전략
+- 12월 22일 🎤 심폐소생술 교육
+- 12월 23일 🎤 기업이 바라는 인재상
 
 ## PDF·강의자료 저작권 안내
 
